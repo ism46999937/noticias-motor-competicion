@@ -1,6 +1,62 @@
 {
   "news": [
     {
+      "date": "2026-11-29",
+      "title": "Marc Marquez claims P2 in emotional Valencia farewell as flawless Fernandez wins",
+      "summary": "The retiring World Champion ends his historic career with a fantastic podium as Aprilia wins the Constructors' crown and Acosta pockets a podium in his last dance with KTM",
+      "url": "https://www.motogp.com/en/news/2026/11/29/marc-marquez-claims-p2-in-emotional-valencia-farewell-as-flawless-fernandez-wins/1268368",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Alex Marquez to miss Sunday's Valencia Grand Prix",
+      "summary": "The #73 has been hospitalised with a severe bronchospasm, meaning he'll sit out his final Grand Prix with Gresini Racing",
+      "url": "https://www.motogp.com/en/news/2026/11/29/alex-marquez-to-miss-sundays-valencia-grand-prix/1269080",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Manuel Gonzalez: meet the 2026 Moto2™ World Champion!",
+      "summary": "It went to the final corner on the final lap, but it’s ManuGas who emerges on top after a stunning season of Moto2",
+      "url": "https://www.motogp.com/en/news/2026/11/29/manuel-gonzalez-the-2026-moto2-world-champion/1268978",
+      "series": "Moto2",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Gonzalez Champion in final corner title fight showdown, Agius victorious in Valencia",
+      "summary": "An epic end to a sensational season brings Manuel Gonzalez the title in the closest-ever Moto2 Championship margin",
+      "url": "https://www.motogp.com/en/news/2026/11/29/gonzalez-champion-in-final-corner-title-fight-showdown-agius-victorious-in-valencia/1268360",
+      "series": "Moto2",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Almansa emerges victorious in Moto3 Valencia stunner",
+      "summary": "The 2026 silver medallist is joined on the podium by Carpe and Quiles in a Moto3 pearler at the Circuit Ricardo Tormo",
+      "url": "https://www.motogp.com/en/news/2026/11/29/almansa-emerges-victorious-in-moto3-valencia-stunner/1268350",
+      "series": "Moto3",
+      "source": "MotoGP.com"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-11-28",
+      "title": "F1 – Russell claims pole in Qatar as Mercedes lock out front row",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-russell-claims-pole-qatar-mercedes-lock-out-front-row"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-11-28",
+      "title": "F1 - 2026 Qatar Grand Prix Post-Qualifying Press Conference Transcript",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript"
+    },
+    {
       "series": "F1",
       "source": "FIA",
       "date": "2026-11-28",
@@ -11,7 +67,7 @@
     {
       "date": "2026-11-28",
       "title": "Bezzecchi beats Martin to pull ahead for Silver as Sprint drama hits for Marquez",
-      "summary": "The #72 takes the spoils to move ahead of teammate Martin by a single point in the fight for silver a Marquez has a crazy dramatic Saturday",
+      "summary": "The #72 takes the spoils to move ahead of teammate Martin by a single point in the fight for silver as Marquez has a dramatic Saturday",
       "url": "https://www.motogp.com/en/news/2026/11/28/bezzecchi-beats-martin-to-pull-ahead-for-silver-as-sprint-drama-hits-for-marquez/1268367",
       "series": "MotoGP",
       "source": "MotoGP.com"
@@ -129,14 +185,6 @@
       "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript"
     },
     {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-26",
-      "title": "F1 - 2026 Qatar Grand Prix Preview",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-preview-0"
-    },
-    {
       "date": "2026-11-26",
       "title": "MEDIA DAY DISPATCH: one last hurrah ahead of 2026’s final round",
       "summary": "MotoGP has criss-crossed the world and seen it all but we’re in our traditional curtain-closer: Valencia",
@@ -149,38 +197,6 @@
       "title": "Joan Mir to return for final Honda farewell in Valencia",
       "summary": "The 2020 World Champion has received clearance from his medical team to return for the final round of the season",
       "url": "https://www.motogp.com/en/news/2026/11/26/joan-mir-to-return-for-final-honda-farewell-in-valencia/1268287",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Aprilia Racing crowned Teams' Champions as Constructors' fight heads to Valencia",
-      "summary": "Aprilia Racing have been crowned the 2026 Teams' Champions, with attention turning to the Constructors’ title in Valencia!",
-      "url": "https://www.motogp.com/en/news/2026/11/25/aprilia-racing-crowned-teams-champions-as-constructors-fight-heads-to-valencia/1268102",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-25",
-      "title": "FIA completes its review of compliance with the 2025 FIA Formula 1 Financial Regulations",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/fia-completes-its-review-compliance-2025-fia-formula-1-financial-regulations"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-25",
-      "title": "Accepted Breach agreement between Alpine Racing Limited and the FIA for procedural breach of the FIA Formula 1 Financial Regulations for F1 Teams",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/accepted-breach-agreement-between-alpine-racing-limited-and-fia-procedural-breach-fia-formula-1"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Ricardo Tormo classics: the best of the Valencia GP",
-      "summary": "We’ve left the best for last! The Valencia GP is here, and what better way to settle in for our final trip than to look back at six legendary battles!",
-      "url": "https://www.motogp.com/en/news/2026/11/25/ricardo-tormo-classics-the-best-of-the-valencia-gp/821345",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -231,30 +247,6 @@
       "title": "WEC: Fuoco puts Ferrari on pole at Monza",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
       "url": "https://www.fia.com/news/wec-fuoco-puts-ferrari-pole-monza"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Quiles makes quick work of Qatar Qualifying",
-      "summary": "The World Champion takes a sixth career pole ahead of Almansa and Uriarte in a mis-timed last lap rush",
-      "url": "https://www.motogp.com/en/news/2026/11/07/quiles-makes-quick-work-of-qatar-qualifying/1184241",
-      "series": "Moto3",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Holgado sets Lusail Moto2 lap record, Guevara and Gonzalez straight into Q2",
-      "summary": "The 1:55s barrier has entered the Moto2 chat in Qatar as the title-chasing duo enjoy a successful Friday evening under the lights",
-      "url": "https://www.motogp.com/en/news/2026/11/06/holgado-sets-lusail-moto2-lap-record-guevara-and-gonzalez-safely-into-q2/1184243",
-      "series": "Moto2",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Quiles heads Almansa in Moto3 Practice, Carpe and Uriarte in Q1 in Qatar",
-      "summary": "The World Champion was in unbeatable form to take a Friday clean sweep whilst two of the riders fighting for P2 overall find themselves in Q1 at Lusail",
-      "url": "https://www.motogp.com/en/news/2026/11/06/m3-qat-pr-report/1184240",
-      "series": "Moto3",
-      "source": "MotoGP.com"
     }
   ],
   "calendars": {
@@ -645,43 +637,43 @@
           "position": 1,
           "name": "Marc Marquez",
           "team": "Ducati Lenovo Team",
-          "points": 439
+          "points": 459
         },
         {
           "position": 2,
           "name": "Marco Bezzecchi",
           "team": "Aprilia Racing",
-          "points": 406
+          "points": 419
         },
         {
           "position": 3,
           "name": "Jorge Martin",
           "team": "Aprilia Racing",
-          "points": 405
+          "points": 416
         },
         {
           "position": 4,
           "name": "Pedro Acosta",
           "team": "Red Bull KTM Factory Racing",
-          "points": 318
+          "points": 334
         },
         {
           "position": 5,
           "name": "Ai Ogura",
           "team": "SuperFile Trackhouse MotoGP Team",
-          "points": 315
+          "points": 325
         },
         {
           "position": 6,
           "name": "Fabio Di Giannantonio",
           "team": "Pertamina Enduro VR46 Racing Team",
-          "points": 303
+          "points": 310
         },
         {
           "position": 7,
           "name": "Raul Fernandez",
           "team": "SuperFile Trackhouse MotoGP Team",
-          "points": 283
+          "points": 308
         },
         {
           "position": 8,
@@ -699,13 +691,13 @@
           "position": 10,
           "name": "Enea Bastianini",
           "team": "Red Bull KTM Tech3",
-          "points": 159
+          "points": 167
         },
         {
           "position": 11,
           "name": "Fermin Aldeguer",
           "team": "BK8 Gresini Racing MotoGP",
-          "points": 139
+          "points": 148
         },
         {
           "position": 12,
@@ -717,19 +709,19 @@
           "position": 13,
           "name": "Luca Marini",
           "team": "Honda HRC Castrol",
-          "points": 124
+          "points": 125
         },
         {
           "position": 14,
           "name": "Fabio Quartararo",
           "team": "Monster Energy Yamaha MotoGP Team",
-          "points": 85
+          "points": 87
         },
         {
           "position": 15,
           "name": "Diogo Moreira",
           "team": "Pro Honda LCR",
-          "points": 78
+          "points": 82
         },
         {
           "position": 16,
@@ -741,19 +733,19 @@
           "position": 17,
           "name": "Johann Zarco",
           "team": "Castrol Honda LCR",
-          "points": 63
+          "points": 66
         },
         {
           "position": 18,
-          "name": "Jack Miller",
-          "team": "Prima Pramac Yamaha MotoGP",
-          "points": 34
+          "name": "Joan Mir",
+          "team": "Honda HRC Castrol",
+          "points": 39
         },
         {
           "position": 19,
-          "name": "Joan Mir",
-          "team": "Honda HRC Castrol",
-          "points": 33
+          "name": "Jack Miller",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "points": 34
         },
         {
           "position": 20,
@@ -783,7 +775,7 @@
           "position": 24,
           "name": "Pol Espargaro",
           "team": "Red Bull KTM Tech3",
-          "points": 6
+          "points": 11
         },
         {
           "position": 25,
@@ -815,61 +807,61 @@
           "position": 1,
           "name": "Aprilia Racing",
           "team": "Aprilia Racing",
-          "points": 811
+          "points": 835
         },
         {
           "position": 2,
           "name": "Ducati Lenovo Team",
           "team": "Ducati Lenovo Team",
-          "points": 619
+          "points": 639
         },
         {
           "position": 3,
           "name": "SuperFile Trackhouse MotoGP Team",
           "team": "SuperFile Trackhouse MotoGP Team",
-          "points": 598
+          "points": 633
         },
         {
           "position": 4,
           "name": "Red Bull KTM Factory Racing",
           "team": "Red Bull KTM Factory Racing",
-          "points": 447
+          "points": 463
         },
         {
           "position": 5,
           "name": "Pertamina Enduro VR46 Racing Team",
           "team": "Pertamina Enduro VR46 Racing Team",
-          "points": 374
+          "points": 381
         },
         {
           "position": 6,
           "name": "BK8 Gresini Racing MotoGP",
           "team": "BK8 Gresini Racing MotoGP",
-          "points": 365
+          "points": 374
         },
         {
           "position": 7,
           "name": "Red Bull KTM Tech3",
           "team": "Red Bull KTM Tech3",
-          "points": 182
+          "points": 195
         },
         {
           "position": 8,
           "name": "Honda HRC",
           "team": "Honda HRC",
-          "points": 165
+          "points": 172
         },
         {
           "position": 9,
           "name": "LCR Honda",
           "team": "LCR Honda",
-          "points": 141
+          "points": 148
         },
         {
           "position": 10,
           "name": "Monster Energy Yamaha MotoGP Team",
           "team": "Monster Energy Yamaha MotoGP Team",
-          "points": 116
+          "points": 118
         },
         {
           "position": 11,
@@ -885,13 +877,13 @@
           "position": 1,
           "name": "Manuel Gonzalez",
           "team": "LIQUI MOLY Dynavolt Intact GP",
-          "points": 286.5
+          "points": 302.5
         },
         {
           "position": 2,
           "name": "Izan Guevara",
           "team": "BLU CRU Pramac Yamaha Moto2",
-          "points": 282
+          "points": 302
         },
         {
           "position": 3,
@@ -902,74 +894,74 @@
         {
           "position": 4,
           "name": "Daniel Holgado",
-          "team": "CFMOTO Power Electronics Aspar Team",
+          "team": "CFMOTO Inde Aspar Team",
           "points": 225
         },
         {
           "position": 5,
           "name": "David Alonso",
-          "team": "CFMOTO Power Electronics Aspar Team",
+          "team": "CFMOTO Inde Aspar Team",
           "points": 217
         },
         {
           "position": 6,
           "name": "Senna Agius",
           "team": "LIQUI MOLY Dynavolt Intact GP",
-          "points": 191
+          "points": 216
         },
         {
           "position": 7,
           "name": "Filip Salac",
           "team": "OnlyFans American Racing Team",
-          "points": 162
+          "points": 170
         },
         {
           "position": 8,
+          "name": "Celestino Vietti",
+          "team": "BETA Tools SpeedRS Team",
+          "points": 156
+        },
+        {
+          "position": 9,
           "name": "Alonso Lopez",
           "team": "ITALJET Gresini Moto2",
           "points": 154.5
         },
         {
-          "position": 9,
-          "name": "Celestino Vietti",
-          "team": "BETA Tools SpeedRS Team",
-          "points": 146
-        },
-        {
           "position": 10,
           "name": "Daniel Muñoz",
           "team": "Italtrans Racing Team",
-          "points": 122
+          "points": 131
         },
         {
           "position": 11,
           "name": "Collin Veijer",
           "team": "Red Bull KTM Ajo",
-          "points": 96.5
+          "points": 98.5
         },
         {
           "position": 12,
           "name": "Alex Escrig",
           "team": "KLINT Racing Team",
-          "points": 90
+          "points": 95
         },
         {
           "position": 13,
           "name": "Tony Arbolino",
           "team": "REDS Fantic Racing",
-          "points": 82.5
+          "points": 88.5
         },
         {
           "position": 14,
           "name": "Adrian Huertas",
           "team": "Italtrans Racing Team",
-          "points": 64
+          "points": 75
         },
         {
           "position": 15,
           "name": "Barry Baltus",
           "team": "REDS Fantic Racing",
-          "points": 61
+          "points": 68
         },
         {
           "position": 16,
@@ -981,7 +973,7 @@
           "position": 17,
           "name": "Deniz öncü",
           "team": "ELF Marc VDS Racing Team",
-          "points": 47.5
+          "points": 51.5
         },
         {
           "position": 18,
@@ -993,19 +985,19 @@
           "position": 19,
           "name": "Luca Lunetta",
           "team": "BETA Tools SpeedRS Team",
-          "points": 27
+          "points": 40
         },
         {
           "position": 20,
-          "name": "Ayumu Sasaki",
-          "team": "Momoven Idrofoglia RW Racing Team",
-          "points": 26
+          "name": "Angel Piqueras",
+          "team": "QJMOTOR - MSI",
+          "points": 27
         },
         {
           "position": 21,
-          "name": "Angel Piqueras",
-          "team": "QJMOTOR - MSI",
-          "points": 24
+          "name": "Ayumu Sasaki",
+          "team": "Momoven Idrofoglia RW Racing Team",
+          "points": 26
         },
         {
           "position": 22,
@@ -1015,15 +1007,15 @@
         },
         {
           "position": 23,
-          "name": "Zonta Vd Goorbergh",
-          "team": "Momoven Idrofoglia RW Racing Team",
-          "points": 20
+          "name": "Aron Canet",
+          "team": "ELF Marc VDS Racing Team",
+          "points": 20.5
         },
         {
           "position": 24,
-          "name": "Aron Canet",
-          "team": "ELF Marc VDS Racing Team",
-          "points": 19.5
+          "name": "Zonta Vd Goorbergh",
+          "team": "Momoven Idrofoglia RW Racing Team",
+          "points": 20
         },
         {
           "position": 25,
@@ -1055,43 +1047,43 @@
           "position": 1,
           "name": "LIQUI MOLY Dynavolt Intact GP",
           "team": "LIQUI MOLY Dynavolt Intact GP",
-          "points": 477.5
+          "points": 518.5
         },
         {
           "position": 2,
-          "name": "CFMOTO Power Electronics Aspar Team",
-          "team": "CFMOTO Power Electronics Aspar Team",
+          "name": "CFMOTO Inde Aspar Team",
+          "team": "CFMOTO Inde Aspar Team",
           "points": 442
         },
         {
           "position": 3,
           "name": "BLU CRU Pramac Yamaha Moto2",
           "team": "BLU CRU Pramac Yamaha Moto2",
-          "points": 302.5
+          "points": 322.5
         },
         {
           "position": 4,
           "name": "QJMOTOR - MSI",
           "team": "QJMOTOR - MSI",
-          "points": 254.5
+          "points": 257.5
         },
         {
           "position": 5,
           "name": "OnlyFans American Racing Team",
           "team": "OnlyFans American Racing Team",
-          "points": 209
+          "points": 217
         },
         {
           "position": 6,
           "name": "Italtrans Racing Team",
           "team": "Italtrans Racing Team",
-          "points": 186
+          "points": 206
         },
         {
           "position": 7,
           "name": "BETA Tools SpeedRS Team",
           "team": "BETA Tools SpeedRS Team",
-          "points": 173
+          "points": 196
         },
         {
           "position": 8,
@@ -1101,27 +1093,27 @@
         },
         {
           "position": 9,
-          "name": "Red Bull KTM Ajo",
-          "team": "Red Bull KTM Ajo",
-          "points": 152.5
+          "name": "REDS Fantic Racing",
+          "team": "REDS Fantic Racing",
+          "points": 156.5
         },
         {
           "position": 10,
-          "name": "REDS Fantic Racing",
-          "team": "REDS Fantic Racing",
-          "points": 143.5
+          "name": "Red Bull KTM Ajo",
+          "team": "Red Bull KTM Ajo",
+          "points": 154.5
         },
         {
           "position": 11,
           "name": "KLINT Racing Team",
           "team": "KLINT Racing Team",
-          "points": 91
+          "points": 96
         },
         {
           "position": 12,
           "name": "ELF Marc VDS Racing Team",
           "team": "ELF Marc VDS Racing Team",
-          "points": 67
+          "points": 72
         },
         {
           "position": 13,
@@ -1142,68 +1134,68 @@
         {
           "position": 1,
           "name": "Maximo Quiles",
-          "team": "CFMOTO Gaviota Aspar Team",
-          "points": 417
+          "team": "CFMOTO Valresa Aspar Team",
+          "points": 433
         },
         {
           "position": 2,
           "name": "David Almansa",
           "team": "Liqui Moly Dynavolt Intact GP",
-          "points": 266
+          "points": 291
         },
         {
           "position": 3,
           "name": "Alvaro Carpe",
           "team": "Red Bull KTM Ajo",
-          "points": 224
+          "points": 244
         },
         {
           "position": 4,
           "name": "Brian Uriarte",
           "team": "Red Bull KTM Ajo",
-          "points": 217
+          "points": 230
         },
         {
           "position": 5,
           "name": "Adrian Fernandez",
           "team": "Leopard Racing",
-          "points": 193
+          "points": 202
         },
         {
           "position": 6,
-          "name": "Veda Pratama",
-          "team": "Honda Team Asia",
-          "points": 144
+          "name": "Marco Morelli",
+          "team": "CFMOTO Valresa Aspar Team",
+          "points": 151
         },
         {
           "position": 7,
-          "name": "Marco Morelli",
-          "team": "CFMOTO Gaviota Aspar Team",
-          "points": 141
+          "name": "Veda Pratama",
+          "team": "Honda Team Asia",
+          "points": 148
         },
         {
           "position": 8,
+          "name": "Hakim Danish",
+          "team": "AEON Credit - MT Helmets - MSI",
+          "points": 128
+        },
+        {
+          "position": 9,
           "name": "Valentin Perrone",
           "team": "Red Bull KTM Tech3",
           "points": 127
         },
         {
-          "position": 9,
-          "name": "Hakim Danish",
-          "team": "AEON Credit - MT Helmets - MSI",
-          "points": 125
-        },
-        {
           "position": 10,
           "name": "Rico Salmela",
           "team": "Red Bull KTM Tech3",
-          "points": 113
+          "points": 124
         },
         {
           "position": 11,
           "name": "Matteo Bertelle",
           "team": "LEVEL UP - MTA",
-          "points": 103
+          "points": 105
         },
         {
           "position": 12,
@@ -1213,21 +1205,21 @@
         },
         {
           "position": 13,
-          "name": "Joel Kelso",
-          "team": "GRYD Racing",
-          "points": 85
+          "name": "Adrian Cruces",
+          "team": "CIP Green Power",
+          "points": 91
         },
         {
           "position": 14,
-          "name": "Adrian Cruces",
-          "team": "CIP Green Power",
-          "points": 84
+          "name": "Joel Esteban",
+          "team": "LEVEL UP - MTA",
+          "points": 89
         },
         {
           "position": 15,
-          "name": "Joel Esteban",
-          "team": "LEVEL UP - MTA",
-          "points": 83
+          "name": "Joel Kelso",
+          "team": "GRYD Racing",
+          "points": 85
         },
         {
           "position": 16,
@@ -1239,7 +1231,7 @@
           "position": 17,
           "name": "Casey O'gorman",
           "team": "SIC58 Squadra Corse",
-          "points": 68
+          "points": 73
         },
         {
           "position": 18,
@@ -1249,21 +1241,21 @@
         },
         {
           "position": 19,
+          "name": "Jesus Rios",
+          "team": "Rivacold Snipers Team",
+          "points": 57
+        },
+        {
+          "position": 20,
           "name": "Ryusei Yamanaka",
           "team": "AEON Credit - MT Helmets - MSI",
           "points": 53
         },
         {
-          "position": 20,
-          "name": "Jesus Rios",
-          "team": "Rivacold Snipers Team",
-          "points": 49
-        },
-        {
           "position": 21,
           "name": "Scott Ogden",
           "team": "CIP Green Power",
-          "points": 46
+          "points": 47
         },
         {
           "position": 22,
@@ -1305,51 +1297,51 @@
       "teams": [
         {
           "position": 1,
-          "name": "CFMOTO Gaviota Aspar Team",
-          "team": "CFMOTO Gaviota Aspar Team",
-          "points": 558
+          "name": "CFMOTO Valresa Aspar Team",
+          "team": "CFMOTO Valresa Aspar Team",
+          "points": 584
         },
         {
           "position": 2,
           "name": "Red Bull KTM Ajo",
           "team": "Red Bull KTM Ajo",
-          "points": 441
+          "points": 474
         },
         {
           "position": 3,
           "name": "Liqui Moly Dynavolt Intact GP",
           "team": "Liqui Moly Dynavolt Intact GP",
-          "points": 353
+          "points": 378
         },
         {
           "position": 4,
           "name": "Leopard Racing",
           "team": "Leopard Racing",
-          "points": 288
+          "points": 297
         },
         {
           "position": 5,
           "name": "Red Bull KTM Tech3",
           "team": "Red Bull KTM Tech3",
-          "points": 240
+          "points": 251
         },
         {
           "position": 6,
           "name": "LEVEL UP - MTA",
           "team": "LEVEL UP - MTA",
-          "points": 186
+          "points": 194
         },
         {
           "position": 7,
           "name": "AEON Credit - MT Helmets - MSI",
           "team": "AEON Credit - MT Helmets - MSI",
-          "points": 178
+          "points": 181
         },
         {
           "position": 8,
           "name": "Honda Team Asia",
           "team": "Honda Team Asia",
-          "points": 151
+          "points": 155
         },
         {
           "position": 9,
@@ -1361,19 +1353,19 @@
           "position": 10,
           "name": "CIP Green Power",
           "team": "CIP Green Power",
-          "points": 130
+          "points": 138
         },
         {
           "position": 11,
           "name": "SIC58 Squadra Corse",
           "team": "SIC58 Squadra Corse",
-          "points": 70
+          "points": 75
         },
         {
           "position": 12,
           "name": "Rivacold Snipers Team",
           "team": "Rivacold Snipers Team",
-          "points": 49
+          "points": 57
         },
         {
           "position": 13,
@@ -3018,7 +3010,7 @@
       }
     }
   },
-  "updatedAt": "2026-11-28T16:17:32.943679+00:00",
+  "updatedAt": "2026-11-29T16:24:42.261866+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3037,15 +3029,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-11-28T16:17:32.943679+00:00",
-    "Moto2": "2026-11-28T16:17:32.943679+00:00",
-    "Moto3": "2026-11-28T16:17:32.943679+00:00",
+    "MotoGP": "2026-11-29T16:24:42.261866+00:00",
+    "Moto2": "2026-11-29T16:24:42.261866+00:00",
+    "Moto3": "2026-11-29T16:24:42.261866+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-11-28T16:17:32.943679+00:00",
-    "F2": "2026-11-28T16:17:32.943679+00:00",
-    "F3": "2026-11-28T16:17:32.943679+00:00",
-    "WEC": "2026-11-28T16:17:32.943679+00:00"
+    "F1": "2026-11-29T16:24:42.261866+00:00",
+    "F2": "2026-11-29T16:24:42.261866+00:00",
+    "F3": "2026-11-29T16:24:42.261866+00:00",
+    "WEC": "2026-11-29T16:24:42.261866+00:00"
   },
-  "newsUpdatedAt": "2026-11-28T16:17:33.832505+00:00",
-  "newsCheckedAt": "2026-11-28T16:17:33.832505+00:00"
+  "newsUpdatedAt": "2026-11-29T16:24:43.613482+00:00",
+  "newsCheckedAt": "2026-11-29T16:24:43.613482+00:00"
 }
