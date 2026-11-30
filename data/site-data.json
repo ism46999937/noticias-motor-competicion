@@ -1,6 +1,62 @@
 {
   "news": [
     {
+      "date": "2026-11-30",
+      "title": "Marc Marquez confirmed for Valencia Test",
+      "summary": "The #93 will make a first and only appearance alongside Acosta on Tuesday – heading out to test the new 850cc machinery",
+      "url": "https://www.motogp.com/en/news/2026/11/30/marc-marquez-confirmed-for-valencia-test/1269410",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Valencia Test: How to follow the action!",
+      "summary": "2027 starts now: from new faces to new machines, have a look at everything you need to stay up to date with MotoGP’s Valencia Test!",
+      "url": "https://www.motogp.com/en/news/2026/11/30/valencia-test-how-to-follow-the-action/1269375",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "MotoGP Valencia Test LIVE: Follow the start of the 2027 era",
+      "summary": "New machines, new faces, a new era. Follow the 2026 MotoGP Valencia Test LIVE with the latest lap times, rider debuts, technical developments and reactions as the 850cc era begins",
+      "url": "https://www.motogp.com/en/news/2026/11/30/motogp-valencia-test-live-follow-the-start-of-the-2027-era/1269281",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Talking Points: \"It was the shortest race of my career\"",
+      "summary": "The biggest topics from a weekend of emotional farewells, history and unforgettable racing in Valencia",
+      "url": "https://www.motogp.com/en/news/2026/11/30/talking-points-it-was-the-shortest-race-of-my-career/1269272",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Aprilia clinch 2026 Constructors' Championship in Valencia",
+      "summary": "After an incredible season, Aprilia have clinched the 2026 Constructors' Championship in Valencia, creating further Noale history!",
+      "url": "https://www.motogp.com/en/news/2026/11/29/aprilia-clinch-2026-constructors-championship-in-valencia/1269224",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-11-29",
+      "title": "F1 – Antonelli wins in Qatar as damage hampers Russell",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-antonelli-wins-qatar-damage-hampers-russell"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-11-29",
+      "title": "F1 - 2026 Qatar Grand Prix Post-Race Press Conference Transcript",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-race-press-conference-transcript"
+    },
+    {
       "date": "2026-11-29",
       "title": "Marc Marquez claims P2 in emotional Valencia farewell as flawless Fernandez wins",
       "summary": "The retiring World Champion ends his historic career with a fantastic podium as Aprilia wins the Constructors' crown and Acosta pockets a podium in his last dance with KTM",
@@ -121,22 +177,6 @@
       "url": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-disrupted-qatar-fp2"
     },
     {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-27",
-      "title": "F1 - 2026 Qatar Grand Prix - Friday Press Conference Transcript",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-27",
-      "title": "F1 – Antonelli leads Mercedes one-two in Qatar opening practice",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-qatar-opening-practice"
-    },
-    {
       "date": "2026-11-27",
       "title": "Marc Marquez sets new lap record in final Friday of MotoGP career in Valencia",
       "summary": "Having announced his retirement in the morning, the #93 signed off a momentous day in the only way he knows how – by being fastest and with 0.247s over everyone else",
@@ -146,58 +186,10 @@
     },
     {
       "date": "2026-11-27",
-      "title": "Bezzecchi fastest as Marc Marquez announces MotoGP retirement in Valencia",
-      "summary": "The Italian fronts the FP1 field, from the World Champion, who confirms on Friday morning that this will be his last weekend of competition",
-      "url": "https://www.motogp.com/en/news/2026/11/27/bezzecchi-fastest-as-marc-marquez-announces-motogp-retirement-in-valencia/1268362",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "FREE to watch: the best of Marc Marquez",
-      "summary": "In full and for free, enjoy some of our picks for the best performances we've seen from the #93's tenure in MotoGP",
-      "url": "https://www.motogp.com/en/news/2026/11/27/free-to-watch-the-best-of-marc-marquez/1268596",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Marc Marquez announces retirement from MotoGP",
-      "summary": "The Ducati Lenovo Team rider announces that 2026 will be his last season as he reveals the news in FP1 at Valencia",
-      "url": "https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-27",
       "title": "Almansa obliterates lap record to top final Practice of 2026 in Moto3",
       "summary": "The 2026 runner-up had his usual trademark Friday to grab P1 with the top 4 all under the previous lap record",
       "url": "https://www.motogp.com/en/news/2026/11/27/almansa-obliterates-lap-record-to-top-final-practice-of-2026-in-moto3/1268348",
       "series": "Moto3",
-      "source": "MotoGP.com"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-26",
-      "title": "F1 - 2026 Qatar Grand Prix - Thursday Press Conference Transcript",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "MEDIA DAY DISPATCH: one last hurrah ahead of 2026’s final round",
-      "summary": "MotoGP has criss-crossed the world and seen it all but we’re in our traditional curtain-closer: Valencia",
-      "url": "https://www.motogp.com/en/news/2026/11/26/media-day-dispatch-one-last-hurrah-ahead-of-2026s-final-round/1268361",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Joan Mir to return for final Honda farewell in Valencia",
-      "summary": "The 2020 World Champion has received clearance from his medical team to return for the final round of the season",
-      "url": "https://www.motogp.com/en/news/2026/11/26/joan-mir-to-return-for-final-honda-farewell-in-valencia/1268287",
-      "series": "MotoGP",
       "source": "MotoGP.com"
     },
     {
@@ -971,7 +963,7 @@
         },
         {
           "position": 17,
-          "name": "Deniz öncü",
+          "name": "Deniz Öncü",
           "team": "ELF Marc VDS Racing Team",
           "points": 51.5
         },
@@ -1477,55 +1469,55 @@
           "position": 1,
           "name": "Andrea Kimi Antonelli",
           "team": "Mercedes",
-          "points": 402.0
+          "points": 427.0
         },
         {
           "position": 2,
           "name": "Max Verstappen",
           "team": "Red Bull",
-          "points": 304.0
+          "points": 316.0
         },
         {
           "position": 3,
-          "name": "Lewis Hamilton",
-          "team": "Ferrari",
-          "points": 267.0
+          "name": "George Russell",
+          "team": "Mercedes",
+          "points": 282.0
         },
         {
           "position": 4,
-          "name": "George Russell",
-          "team": "Mercedes",
-          "points": 264.0
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "points": 275.0
         },
         {
           "position": 5,
           "name": "Lando Norris",
           "team": "McLaren",
-          "points": 264.0
+          "points": 274.0
         },
         {
           "position": 6,
           "name": "Charles Leclerc",
           "team": "Ferrari",
-          "points": 250.0
+          "points": 256.0
         },
         {
           "position": 7,
           "name": "Oscar Piastri",
           "team": "McLaren",
-          "points": 167.0
+          "points": 182.0
         },
         {
           "position": 8,
           "name": "Isack Hadjar",
           "team": "Red Bull",
-          "points": 122.0
+          "points": 126.0
         },
         {
           "position": 9,
           "name": "Liam Lawson",
           "team": "RB F1 Team",
-          "points": 89.0
+          "points": 91.0
         },
         {
           "position": 10,
@@ -1555,7 +1547,7 @@
           "position": 14,
           "name": "Gabriel Bortoleto",
           "team": "Audi",
-          "points": 14.0
+          "points": 15.0
         },
         {
           "position": 15,
@@ -1629,31 +1621,31 @@
           "position": 1,
           "name": "Mercedes",
           "team": "German",
-          "points": 666.0
+          "points": 709.0
         },
         {
           "position": 2,
           "name": "Ferrari",
           "team": "Italian",
-          "points": 517.0
+          "points": 531.0
         },
         {
           "position": 3,
           "name": "Red Bull",
           "team": "Austrian",
-          "points": 440.0
+          "points": 456.0
         },
         {
           "position": 4,
           "name": "McLaren",
           "team": "British",
-          "points": 431.0
+          "points": 456.0
         },
         {
           "position": 5,
           "name": "RB F1 Team",
           "team": "Italian",
-          "points": 114.0
+          "points": 116.0
         },
         {
           "position": 6,
@@ -1671,7 +1663,7 @@
           "position": 8,
           "name": "Audi",
           "team": "German",
-          "points": 28.0
+          "points": 29.0
         },
         {
           "position": 9,
@@ -3010,7 +3002,7 @@
       }
     }
   },
-  "updatedAt": "2026-11-29T16:24:42.261866+00:00",
+  "updatedAt": "2026-11-30T20:24:41.034173+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3029,15 +3021,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-11-29T16:24:42.261866+00:00",
-    "Moto2": "2026-11-29T16:24:42.261866+00:00",
-    "Moto3": "2026-11-29T16:24:42.261866+00:00",
+    "MotoGP": "2026-11-30T20:24:41.034173+00:00",
+    "Moto2": "2026-11-30T20:24:41.034173+00:00",
+    "Moto3": "2026-11-30T20:24:41.034173+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-11-29T16:24:42.261866+00:00",
-    "F2": "2026-11-29T16:24:42.261866+00:00",
-    "F3": "2026-11-29T16:24:42.261866+00:00",
-    "WEC": "2026-11-29T16:24:42.261866+00:00"
+    "F1": "2026-11-30T20:24:41.034173+00:00",
+    "F2": "2026-11-30T20:24:41.034173+00:00",
+    "F3": "2026-11-30T20:24:41.034173+00:00",
+    "WEC": "2026-11-30T20:24:41.034173+00:00"
   },
-  "newsUpdatedAt": "2026-11-29T16:24:43.613482+00:00",
-  "newsCheckedAt": "2026-11-29T16:24:43.613482+00:00"
+  "newsUpdatedAt": "2026-11-30T20:24:41.808298+00:00",
+  "newsCheckedAt": "2026-11-30T20:24:41.808298+00:00"
 }
