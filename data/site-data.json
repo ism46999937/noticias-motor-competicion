@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "date": "2026-12-01",
+      "title": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
+      "summary": "After a day of headline changes, final farewells and new faces, catch up on everything from Valencia!",
+      "url": "https://www.motogp.com/en/news/2026/12/01/quartararo-fastest-on-honda-debut-as-motogp-makes-850cc-history/1269553",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "MotoGP and teams meet in Valencia to discuss long term vision",
+      "summary": "MotoGP Group met with senior management and ownership representatives from all eleven teams in Valencia yesterday (30/11) to reflect on the progress made in 2026 and discuss the future evolution of the sport in 2027 and beyond.",
+      "url": "https://www.motogp.com/en/news/2026/12/01/motogp-and-teams-meet-in-valencia-to-discuss-long-term-vision-long-term-vision/1269551",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "MotoGP Valencia Test as it happened: Catch up on the start of the 2027 era",
+      "summary": "New machines, new faces, a new era. See how the the 2027 MotoGP Valencia Test unfolded with lap times, rider debuts, technical developments and reactions as the 850cc era begins",
+      "url": "https://www.motogp.com/en/news/2026/12/01/motogp-valencia-test-live-follow-the-start-of-the-2027-era/1269281",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-11-30",
       "title": "Marc Marquez confirmed for Valencia Test",
       "summary": "The #93 will make a first and only appearance alongside Acosta on Tuesday – heading out to test the new 850cc machinery",
@@ -13,14 +37,6 @@
       "title": "Valencia Test: How to follow the action!",
       "summary": "2027 starts now: from new faces to new machines, have a look at everything you need to stay up to date with MotoGP’s Valencia Test!",
       "url": "https://www.motogp.com/en/news/2026/11/30/valencia-test-how-to-follow-the-action/1269375",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "MotoGP Valencia Test LIVE: Follow the start of the 2027 era",
-      "summary": "New machines, new faces, a new era. Follow the 2026 MotoGP Valencia Test LIVE with the latest lap times, rider debuts, technical developments and reactions as the 850cc era begins",
-      "url": "https://www.motogp.com/en/news/2026/11/30/motogp-valencia-test-live-follow-the-start-of-the-2027-era/1269281",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -146,14 +162,6 @@
     },
     {
       "date": "2026-11-28",
-      "title": "Pedrosa bids farewell to Red Bull KTM testing role",
-      "summary": "The MotoGP Hall of Famer departs his role with the factory after eight seasons",
-      "url": "https://www.motogp.com/en/news/2026/11/28/pedrosa-bids-farewell-to-red-bull-ktm-testing-role/1268932",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-28",
       "title": "Agius to bow out of Moto2 from pole as Championship twists again",
       "summary": "The Aussie will launch from the front alongside Holgado and Guevara, while Championship leader Gonzalez starts from tenth!",
       "url": "https://www.motogp.com/en/news/2026/11/28/agius-to-bow-out-of-moto2-from-pole-as-championship-twists-again/1268353",
@@ -175,14 +183,6 @@
       "title": "F1 – Antonelli leads Mercedes one-two in disrupted Qatar FP2",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
       "url": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-disrupted-qatar-fp2"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Marc Marquez sets new lap record in final Friday of MotoGP career in Valencia",
-      "summary": "Having announced his retirement in the morning, the #93 signed off a momentous day in the only way he knows how – by being fastest and with 0.247s over everyone else",
-      "url": "https://www.motogp.com/en/news/2026/11/27/marc-marquez-sets-new-lap-record-in-final-friday-of-motogp-career-in-valencia/1268364",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
     },
     {
       "date": "2026-11-27",
@@ -3002,7 +3002,7 @@
       }
     }
   },
-  "updatedAt": "2026-11-30T20:24:41.034173+00:00",
+  "updatedAt": "2026-12-02T04:47:02.774415+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3021,15 +3021,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-11-30T20:24:41.034173+00:00",
-    "Moto2": "2026-11-30T20:24:41.034173+00:00",
-    "Moto3": "2026-11-30T20:24:41.034173+00:00",
+    "MotoGP": "2026-12-02T04:47:02.774415+00:00",
+    "Moto2": "2026-12-02T04:47:02.774415+00:00",
+    "Moto3": "2026-12-02T04:47:02.774415+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-11-30T20:24:41.034173+00:00",
-    "F2": "2026-11-30T20:24:41.034173+00:00",
-    "F3": "2026-11-30T20:24:41.034173+00:00",
-    "WEC": "2026-11-30T20:24:41.034173+00:00"
+    "F1": "2026-12-02T04:47:02.774415+00:00",
+    "F2": "2026-12-02T04:47:02.774415+00:00",
+    "F3": "2026-12-02T04:47:02.774415+00:00",
+    "WEC": "2026-12-02T04:47:02.774415+00:00"
   },
-  "newsUpdatedAt": "2026-11-30T20:24:41.808298+00:00",
-  "newsCheckedAt": "2026-11-30T20:24:41.808298+00:00"
+  "newsUpdatedAt": "2026-12-02T04:47:03.782171+00:00",
+  "newsCheckedAt": "2026-12-02T04:47:03.782171+00:00"
 }
