@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-12-02",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix Preview",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-12-02",
+      "title": "F1 - 2026 Abu Dhabi GP Schedule of Press Conferences",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-gp-schedule-press-conferences"
+    },
+    {
       "date": "2026-12-01",
       "title": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
       "summary": "After a day of headline changes, final farewells and new faces, catch up on everything from Valencia!",
@@ -129,14 +145,6 @@
       "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript"
     },
     {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-28",
-      "title": "F1 – Antonelli tops final practice in Qatar as Mercedes continue to dominate",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-antonelli-tops-final-practice-qatar-mercedes-continue-dominate"
-    },
-    {
       "date": "2026-11-28",
       "title": "Bezzecchi beats Martin to pull ahead for Silver as Sprint drama hits for Marquez",
       "summary": "The #72 takes the spoils to move ahead of teammate Martin by a single point in the fight for silver as Marquez has a dramatic Saturday",
@@ -175,14 +183,6 @@
       "url": "https://www.motogp.com/en/news/2026/11/28/uriarte-rules-valencia-as-late-drama-denies-almansa/1268349",
       "series": "Moto3",
       "source": "MotoGP.com"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-11-27",
-      "title": "F1 – Antonelli leads Mercedes one-two in disrupted Qatar FP2",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-disrupted-qatar-fp2"
     },
     {
       "date": "2026-11-27",
@@ -3002,7 +3002,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-02T04:47:02.774415+00:00",
+  "updatedAt": "2026-12-03T09:15:04.093454+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3021,15 +3021,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-02T04:47:02.774415+00:00",
-    "Moto2": "2026-12-02T04:47:02.774415+00:00",
-    "Moto3": "2026-12-02T04:47:02.774415+00:00",
+    "MotoGP": "2026-12-03T09:15:04.093454+00:00",
+    "Moto2": "2026-12-03T09:15:04.093454+00:00",
+    "Moto3": "2026-12-03T09:15:04.093454+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-02T04:47:02.774415+00:00",
-    "F2": "2026-12-02T04:47:02.774415+00:00",
-    "F3": "2026-12-02T04:47:02.774415+00:00",
-    "WEC": "2026-12-02T04:47:02.774415+00:00"
+    "F1": "2026-12-03T09:15:04.093454+00:00",
+    "F2": "2026-12-03T09:15:04.093454+00:00",
+    "F3": "2026-12-03T09:15:04.093454+00:00",
+    "WEC": "2026-12-03T09:15:04.093454+00:00"
   },
-  "newsUpdatedAt": "2026-12-02T04:47:03.782171+00:00",
-  "newsCheckedAt": "2026-12-02T04:47:03.782171+00:00"
+  "newsUpdatedAt": "2026-12-03T09:15:05.057267+00:00",
+  "newsCheckedAt": "2026-12-03T09:15:05.057267+00:00"
 }
