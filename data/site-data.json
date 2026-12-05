@@ -3,6 +3,22 @@
     {
       "series": "F1",
       "source": "FIA",
+      "date": "2026-12-05",
+      "title": "F1 – Hadjar takes maiden pole ion Abu Dhjabi ahead of Antonelli and Russell",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-ion-abu-dhjabi-ahead-antonelli-and-russell"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
+      "date": "2026-12-05",
+      "title": "F1 - Norris tops final practice at Yas Marina ahead of Russell and Piastri",
+      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
+      "url": "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri"
+    },
+    {
+      "series": "F1",
+      "source": "FIA",
       "date": "2026-12-04",
       "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
@@ -79,14 +95,6 @@
       "title": "F1 - 2026 Abu Dhabi Grand Prix Preview",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
       "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-02",
-      "title": "F1 - 2026 Abu Dhabi GP Schedule of Press Conferences",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-gp-schedule-press-conferences"
     },
     {
       "date": "2026-12-01",
@@ -3026,7 +3034,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-04T16:08:43.520019+00:00",
+  "updatedAt": "2026-12-05T16:28:37.562696+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3045,15 +3053,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-04T16:08:43.520019+00:00",
-    "Moto2": "2026-12-04T16:08:43.520019+00:00",
-    "Moto3": "2026-12-04T16:08:43.520019+00:00",
+    "MotoGP": "2026-12-05T16:28:37.562696+00:00",
+    "Moto2": "2026-12-05T16:28:37.562696+00:00",
+    "Moto3": "2026-12-05T16:28:37.562696+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-04T16:08:43.520019+00:00",
-    "F2": "2026-12-04T16:08:43.520019+00:00",
-    "F3": "2026-12-04T16:08:43.520019+00:00",
-    "WEC": "2026-12-04T16:08:43.520019+00:00"
+    "F1": "2026-12-05T16:28:37.562696+00:00",
+    "F2": "2026-12-05T16:28:37.562696+00:00",
+    "F3": "2026-12-05T16:28:37.562696+00:00",
+    "WEC": "2026-12-05T16:28:37.562696+00:00"
   },
-  "newsUpdatedAt": "2026-12-04T16:08:44.854233+00:00",
-  "newsCheckedAt": "2026-12-04T16:08:44.854233+00:00"
+  "newsUpdatedAt": "2026-12-05T16:28:39.122798+00:00",
+  "newsCheckedAt": "2026-12-05T16:28:39.122798+00:00"
 }
