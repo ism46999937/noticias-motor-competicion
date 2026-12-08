@@ -41,30 +41,6 @@
       "url": "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri"
     },
     {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-04",
-      "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-04",
-      "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-04",
-      "title": "F1 – Verstappen tops opening practice in Abu Dhabi ahead of Ferrari duo",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo"
-    },
-    {
       "date": "2026-12-04",
       "title": "WATCH FREE: When fortune favoured the brave - Brad Binder at his best",
       "summary": "As the South African embarks on a new adventure in WorldSBK, relive three of the #33’s finest performances",
@@ -3042,7 +3018,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-07T20:54:55.799584+00:00",
+  "updatedAt": "2026-12-08T19:38:23.357741+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3061,15 +3037,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-07T20:54:55.799584+00:00",
-    "Moto2": "2026-12-07T20:54:55.799584+00:00",
-    "Moto3": "2026-12-07T20:54:55.799584+00:00",
+    "MotoGP": "2026-12-08T19:38:23.357741+00:00",
+    "Moto2": "2026-12-08T19:38:23.357741+00:00",
+    "Moto3": "2026-12-08T19:38:23.357741+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-07T20:54:55.799584+00:00",
-    "F2": "2026-12-07T20:54:55.799584+00:00",
-    "F3": "2026-12-07T20:54:55.799584+00:00",
-    "WEC": "2026-12-07T20:54:55.799584+00:00"
+    "F1": "2026-12-08T19:38:23.357741+00:00",
+    "F2": "2026-12-08T19:38:23.357741+00:00",
+    "F3": "2026-12-08T19:38:23.357741+00:00",
+    "WEC": "2026-12-08T19:38:23.357741+00:00"
   },
-  "newsUpdatedAt": "2026-12-07T20:54:57.203473+00:00",
-  "newsCheckedAt": "2026-12-07T20:54:57.203473+00:00"
+  "newsUpdatedAt": "2026-12-08T19:38:24.803009+00:00",
+  "newsCheckedAt": "2026-12-08T19:38:24.803009+00:00"
 }
