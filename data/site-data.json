@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-09",
+      "title": "Best of Unseen: historic celebrations from the second part of 2026",
+      "summary": "Enjoy unprecedented behind-the-scenes access to the MotoGP paddock as we bring you through the best off-track memories and moments from the end of the season!",
+      "url": "https://www.motogp.com/en/news/2026/12/09/best-of-unseen-historic-celebrations-from-the-second-part-of-2026/1270439",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "series": "F1",
       "source": "FIA",
       "date": "2026-12-06",
@@ -31,14 +39,6 @@
       "title": "F1 – Hadjar takes maiden pole in Abu Dhabi ahead of Antonelli and Russell",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
       "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-05",
-      "title": "F1 - Norris tops final practice at Yas Marina ahead of Russell and Piastri",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri"
     },
     {
       "date": "2026-12-04",
@@ -125,14 +125,6 @@
       "title": "Talking Points: \"It was the shortest race of my career\"",
       "summary": "The biggest topics from a weekend of emotional farewells, history and unforgettable racing in Valencia",
       "url": "https://www.motogp.com/en/news/2026/11/30/talking-points-it-was-the-shortest-race-of-my-career/1269272",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Aprilia clinch 2026 Constructors' Championship in Valencia",
-      "summary": "After an incredible season, Aprilia have clinched the 2026 Constructors' Championship in Valencia, creating further Noale history!",
-      "url": "https://www.motogp.com/en/news/2026/11/29/aprilia-clinch-2026-constructors-championship-in-valencia/1269224",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -3018,7 +3010,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-08T19:38:23.357741+00:00",
+  "updatedAt": "2026-12-09T22:36:55.242891+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3037,15 +3029,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-08T19:38:23.357741+00:00",
-    "Moto2": "2026-12-08T19:38:23.357741+00:00",
-    "Moto3": "2026-12-08T19:38:23.357741+00:00",
+    "MotoGP": "2026-12-09T22:36:55.242891+00:00",
+    "Moto2": "2026-12-09T22:36:55.242891+00:00",
+    "Moto3": "2026-12-09T22:36:55.242891+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-08T19:38:23.357741+00:00",
-    "F2": "2026-12-08T19:38:23.357741+00:00",
-    "F3": "2026-12-08T19:38:23.357741+00:00",
-    "WEC": "2026-12-08T19:38:23.357741+00:00"
+    "F1": "2026-12-09T22:36:55.242891+00:00",
+    "F2": "2026-12-09T22:36:55.242891+00:00",
+    "F3": "2026-12-09T22:36:55.242891+00:00",
+    "WEC": "2026-12-09T22:36:55.242891+00:00"
   },
-  "newsUpdatedAt": "2026-12-08T19:38:24.803009+00:00",
-  "newsCheckedAt": "2026-12-08T19:38:24.803009+00:00"
+  "newsUpdatedAt": "2026-12-09T22:36:57.150012+00:00",
+  "newsCheckedAt": "2026-12-09T22:36:57.150012+00:00"
 }
