@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-11",
+      "title": "MotoGP confirms official Grand Prix start times for 2027",
+      "summary": "The updated schedule for 2027 has been designed to enhance the sporting spectacle, deliver greater value for fans, and support MotoGP’s continued global growth",
+      "url": "https://www.motogp.com/en/news/2026/12/11/motogp-confirms-official-grand-prix-start-times-for-2027/1269961",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-12-10",
       "title": "IE Business School and MotoGP Group announce strategic collaboration to advance innovation and talent in sports management",
       "summary": "A new collaboration is set to bring IE University students closer to the global sports and motorsport industry through direct engagement with MotoGP Group",
@@ -31,22 +39,6 @@
       "title": "F1 – Verstappen takes dramatic Abu Dhabi victory after late pass on Piastri",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
       "url": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-05",
-      "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Qualifying Press Conference Transcript",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript"
-    },
-    {
-      "series": "F1",
-      "source": "FIA",
-      "date": "2026-12-05",
-      "title": "F1 – Hadjar takes maiden pole in Abu Dhabi ahead of Antonelli and Russell",
-      "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
-      "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell"
     },
     {
       "date": "2026-12-04",
@@ -117,14 +109,6 @@
       "title": "Marc Marquez confirmed for Valencia Test",
       "summary": "The #93 will make a first and only appearance alongside Acosta on Tuesday – heading out to test the new 850cc machinery",
       "url": "https://www.motogp.com/en/news/2026/11/30/marc-marquez-confirmed-for-valencia-test/1269410",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Valencia Test: How to follow the action!",
-      "summary": "2027 starts now: from new faces to new machines, have a look at everything you need to stay up to date with MotoGP’s Valencia Test!",
-      "url": "https://www.motogp.com/en/news/2026/11/30/valencia-test-how-to-follow-the-action/1269375",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -3010,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-11T00:26:08.361707+00:00",
+  "updatedAt": "2026-12-12T00:39:51.578808+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3029,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-11T00:26:08.361707+00:00",
-    "Moto2": "2026-12-11T00:26:08.361707+00:00",
-    "Moto3": "2026-12-11T00:26:08.361707+00:00",
+    "MotoGP": "2026-12-12T00:39:51.578808+00:00",
+    "Moto2": "2026-12-12T00:39:51.578808+00:00",
+    "Moto3": "2026-12-12T00:39:51.578808+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-11T00:26:08.361707+00:00",
-    "F2": "2026-12-11T00:26:08.361707+00:00",
-    "F3": "2026-12-11T00:26:08.361707+00:00",
-    "WEC": "2026-12-11T00:26:08.361707+00:00"
+    "F1": "2026-12-12T00:39:51.578808+00:00",
+    "F2": "2026-12-12T00:39:51.578808+00:00",
+    "F3": "2026-12-12T00:39:51.578808+00:00",
+    "WEC": "2026-12-12T00:39:51.578808+00:00"
   },
-  "newsUpdatedAt": "2026-12-11T00:26:09.723189+00:00",
-  "newsCheckedAt": "2026-12-11T00:26:09.723189+00:00"
+  "newsUpdatedAt": "2026-12-12T00:39:52.796593+00:00",
+  "newsCheckedAt": "2026-12-12T00:39:52.796593+00:00"
 }
