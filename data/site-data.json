@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-14",
+      "title": "Fernandez and Farioli triumph at Rossi's 100km dei Campioni",
+      "summary": "The Yamaha MotoGP test rider takes back-to-back victories in Tavullia as Marini and Di Giannantonio finish runners-up",
+      "url": "https://www.motogp.com/en/news/2026/12/14/fernandez-and-farioli-triumph-at-rossis-100km-dei-campioni/1271003",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-12-11",
       "title": "MotoGP confirms official Grand Prix start times for 2027",
       "summary": "The updated schedule for 2027 has been designed to enhance the sporting spectacle, deliver greater value for fans, and support MotoGP’s continued global growth",
@@ -101,14 +109,6 @@
       "title": "MotoGP Valencia Test as it happened: Catch up on the start of the 2027 era",
       "summary": "New machines, new faces, a new era. See how the the 2027 MotoGP Valencia Test unfolded with lap times, rider debuts, technical developments and reactions as the 850cc era begins",
       "url": "https://www.motogp.com/en/news/2026/12/01/motogp-valencia-test-live-follow-the-start-of-the-2027-era/1269281",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Marc Marquez confirmed for Valencia Test",
-      "summary": "The #93 will make a first and only appearance alongside Acosta on Tuesday – heading out to test the new 850cc machinery",
-      "url": "https://www.motogp.com/en/news/2026/11/30/marc-marquez-confirmed-for-valencia-test/1269410",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -2994,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-13T22:58:19.966476+00:00",
+  "updatedAt": "2026-12-15T03:54:01.056854+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3013,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-13T22:58:19.966476+00:00",
-    "Moto2": "2026-12-13T22:58:19.966476+00:00",
-    "Moto3": "2026-12-13T22:58:19.966476+00:00",
+    "MotoGP": "2026-12-15T03:54:01.056854+00:00",
+    "Moto2": "2026-12-15T03:54:01.056854+00:00",
+    "Moto3": "2026-12-15T03:54:01.056854+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-13T22:58:19.966476+00:00",
-    "F2": "2026-12-13T22:58:19.966476+00:00",
-    "F3": "2026-12-13T22:58:19.966476+00:00",
-    "WEC": "2026-12-13T22:58:19.966476+00:00"
+    "F1": "2026-12-15T03:54:01.056854+00:00",
+    "F2": "2026-12-15T03:54:01.056854+00:00",
+    "F3": "2026-12-15T03:54:01.056854+00:00",
+    "WEC": "2026-12-15T03:54:01.056854+00:00"
   },
-  "newsUpdatedAt": "2026-12-12T00:39:52.796593+00:00",
-  "newsCheckedAt": "2026-12-13T22:58:21.441960+00:00"
+  "newsUpdatedAt": "2026-12-15T03:54:01.974997+00:00",
+  "newsCheckedAt": "2026-12-15T03:54:01.974997+00:00"
 }
