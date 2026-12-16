@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-16",
+      "title": "Best of Unheard: jokes and confusion from the 2026 cooldown room",
+      "summary": "Ever wanted to hear what MotoGP stars speak about post-GP? Luckily, we’ve caught it on camera with the best Unheard from the second part of 2026!",
+      "url": "https://www.motogp.com/en/news/2026/12/16/best-of-unheard-jokes-and-confusion-from-the-2026-cooldown-room/1270440",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-12-15",
       "title": "MotoGP confirms US broadcast plans for 2027 with ESPN and the CW Network",
       "summary": "Three flagship Grands Prix to air on The CW Network, bringing MotoGP to broadcast television alongside ESPN coverage throughout the season",
@@ -101,14 +109,6 @@
       "title": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
       "summary": "After a day of headline changes, final farewells and new faces, catch up on everything from Valencia!",
       "url": "https://www.motogp.com/en/news/2026/12/01/quartararo-fastest-on-honda-debut-as-motogp-makes-850cc-history/1269553",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "MotoGP and teams meet in Valencia to discuss long term vision",
-      "summary": "MotoGP Group met with senior management and ownership representatives from all eleven teams in Valencia yesterday (30/11) to reflect on the progress made in 2026 and discuss the future evolution of the sport in 2027 and beyond.",
-      "url": "https://www.motogp.com/en/news/2026/12/01/motogp-and-teams-meet-in-valencia-to-discuss-long-term-vision-long-term-vision/1269551",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -2994,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-16T03:01:24.799757+00:00",
+  "updatedAt": "2026-12-16T18:09:39.967007+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3013,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-16T03:01:24.799757+00:00",
-    "Moto2": "2026-12-16T03:01:24.799757+00:00",
-    "Moto3": "2026-12-16T03:01:24.799757+00:00",
+    "MotoGP": "2026-12-16T18:09:39.967007+00:00",
+    "Moto2": "2026-12-16T18:09:39.967007+00:00",
+    "Moto3": "2026-12-16T18:09:39.967007+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-16T03:01:24.799757+00:00",
-    "F2": "2026-12-16T03:01:24.799757+00:00",
-    "F3": "2026-12-16T03:01:24.799757+00:00",
-    "WEC": "2026-12-16T03:01:24.799757+00:00"
+    "F1": "2026-12-16T18:09:39.967007+00:00",
+    "F2": "2026-12-16T18:09:39.967007+00:00",
+    "F3": "2026-12-16T18:09:39.967007+00:00",
+    "WEC": "2026-12-16T18:09:39.967007+00:00"
   },
-  "newsUpdatedAt": "2026-12-16T03:01:25.995284+00:00",
-  "newsCheckedAt": "2026-12-16T03:01:25.995284+00:00"
+  "newsUpdatedAt": "2026-12-16T18:09:41.543775+00:00",
+  "newsCheckedAt": "2026-12-16T18:09:41.543775+00:00"
 }
