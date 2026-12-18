@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-17",
+      "title": "Raul Fernandez to be Pedro Acosta’s Teammate at the Ducati Lenovo Team for the 2027 and 2028 seasons",
+      "summary": "The Spaniard will fill the seat vacated by Marc Marquez, forming an exciting new-look Ducati Lenovo Team line-up for the new era of MotoGP",
+      "url": "https://www.motogp.com/en/news/2026/12/17/raul-fernandez-to-be-pedro-acostas-teammate-at-the-ducati-lenovo-team-for-the-2027-and-2028-seasons/1271541",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-12-16",
       "title": "Best of Unheard: jokes and confusion from the 2026 cooldown room",
       "summary": "Ever wanted to hear what MotoGP stars speak about post-GP? Luckily, we’ve caught it on camera with the best Unheard from the second part of 2026!",
@@ -101,14 +109,6 @@
       "title": "WATCH FREE: The days Alex Rins beat the best",
       "summary": "The Spanish rider has called time on his two-wheeled racing career, so let’s rewatch three of his finest victories",
       "url": "https://www.motogp.com/en/news/2026/12/03/watch-free-the-days-alex-rins-beat-the-best/1269708",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
-      "summary": "After a day of headline changes, final farewells and new faces, catch up on everything from Valencia!",
-      "url": "https://www.motogp.com/en/news/2026/12/01/quartararo-fastest-on-honda-debut-as-motogp-makes-850cc-history/1269553",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -2994,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-17T14:29:42.897213+00:00",
+  "updatedAt": "2026-12-18T14:09:12.158329+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3013,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-17T14:29:42.897213+00:00",
-    "Moto2": "2026-12-17T14:29:42.897213+00:00",
-    "Moto3": "2026-12-17T14:29:42.897213+00:00",
+    "MotoGP": "2026-12-18T14:09:12.158329+00:00",
+    "Moto2": "2026-12-18T14:09:12.158329+00:00",
+    "Moto3": "2026-12-18T14:09:12.158329+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-17T14:29:42.897213+00:00",
-    "F2": "2026-12-17T14:29:42.897213+00:00",
-    "F3": "2026-12-17T14:29:42.897213+00:00",
-    "WEC": "2026-12-17T14:29:42.897213+00:00"
+    "F1": "2026-12-18T14:09:12.158329+00:00",
+    "F2": "2026-12-18T14:09:12.158329+00:00",
+    "F3": "2026-12-18T14:09:12.158329+00:00",
+    "WEC": "2026-12-18T14:09:12.158329+00:00"
   },
-  "newsUpdatedAt": "2026-12-16T18:09:41.543775+00:00",
-  "newsCheckedAt": "2026-12-17T14:29:43.957787+00:00"
+  "newsUpdatedAt": "2026-12-18T14:09:13.205358+00:00",
+  "newsCheckedAt": "2026-12-18T14:09:13.205358+00:00"
 }
