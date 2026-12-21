@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-21",
+      "title": "Tardozzi praises Ducati's 2026 efforts: \"Very proud\"",
+      "summary": "After another successful year for the Bologna factory, we look back at how their season unfolded and what Davide Tardozzi’s key takeaways are ahead of a new era",
+      "url": "https://www.motogp.com/en/news/2026/12/21/tardozzi-praises-ducatis-2026-efforts-very-proud/1270852",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-12-17",
       "title": "Raul Fernandez to be Pedro Acosta’s Teammate at the Ducati Lenovo Team for the 2027 and 2028 seasons",
       "summary": "The Spaniard will fill the seat vacated by Marc Marquez, forming an exciting new-look Ducati Lenovo Team line-up for the new era of MotoGP",
@@ -101,14 +109,6 @@
       "title": "WATCH FREE: The top 3 Miller thrillers",
       "summary": "With the Aussie moving to WorldSBK for 2027, we look back at some of Jackass’ best moments",
       "url": "https://www.motogp.com/en/news/2026/12/03/watch-free-the-top-3-miller-thrillers/1269706",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "WATCH FREE: The days Alex Rins beat the best",
-      "summary": "The Spanish rider has called time on his two-wheeled racing career, so let’s rewatch three of his finest victories",
-      "url": "https://www.motogp.com/en/news/2026/12/03/watch-free-the-days-alex-rins-beat-the-best/1269708",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -2994,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-20T13:35:59.310349+00:00",
+  "updatedAt": "2026-12-21T16:59:24.486798+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3013,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-20T13:35:59.310349+00:00",
-    "Moto2": "2026-12-20T13:35:59.310349+00:00",
-    "Moto3": "2026-12-20T13:35:59.310349+00:00",
+    "MotoGP": "2026-12-21T16:59:24.486798+00:00",
+    "Moto2": "2026-12-21T16:59:24.486798+00:00",
+    "Moto3": "2026-12-21T16:59:24.486798+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-20T13:35:59.310349+00:00",
-    "F2": "2026-12-20T13:35:59.310349+00:00",
-    "F3": "2026-12-20T13:35:59.310349+00:00",
-    "WEC": "2026-12-20T13:35:59.310349+00:00"
+    "F1": "2026-12-21T16:59:24.486798+00:00",
+    "F2": "2026-12-21T16:59:24.486798+00:00",
+    "F3": "2026-12-21T16:59:24.486798+00:00",
+    "WEC": "2026-12-21T16:59:24.486798+00:00"
   },
-  "newsUpdatedAt": "2026-12-18T14:09:13.205358+00:00",
-  "newsCheckedAt": "2026-12-20T13:36:00.675344+00:00"
+  "newsUpdatedAt": "2026-12-21T16:59:25.533890+00:00",
+  "newsCheckedAt": "2026-12-21T16:59:25.533890+00:00"
 }
