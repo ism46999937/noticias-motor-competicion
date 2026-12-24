@@ -2,6 +2,14 @@
   "news": [
     {
       "date": "2026-12-23",
+      "title": "It's official! Trackhouse Racing confirms Manuel Gonzalez for 2027",
+      "summary": "Trackhouse Racing MotoGP Team welcomes the reigning Moto2 Champion to the house",
+      "url": "https://www.motogp.com/en/news/2026/12/23/its-official-trackhouse-racing-confirms-manuel-gonzalez-for-2027/1272154",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
+      "date": "2026-12-23",
       "title": "Best of MotoGP's action: 2026 winter break edition",
       "summary": "Unforgettable moves, incredible battles: PURE cinema! Relive the best action from the second half of the season",
       "url": "https://www.motogp.com/en/news/2026/12/23/best-of-motogps-action-2026-winter-break-edition/1270587",
@@ -101,14 +109,6 @@
       "title": "WATCH FREE: When fortune favoured the brave - Brad Binder at his best",
       "summary": "As the South African embarks on a new adventure in WorldSBK, relive three of the #33’s finest performances",
       "url": "https://www.motogp.com/en/news/2026/12/04/watch-free-when-fortune-favoured-the-brave-brad-binder-at-his-best/1269737",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "WATCH FREE: Relax and enjoy the best of Franky!",
-      "summary": "With a move to Aruba.it – Ducati for the 2027 WorldSBK campaign, take a look back over Franco Morbidelli’s best moments in MotoGP",
-      "url": "https://www.motogp.com/en/news/2026/12/04/watch-free-relax-and-enjoy-the-best-of-franky/1269738",
       "series": "MotoGP",
       "source": "MotoGP.com"
     },
@@ -2994,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-23T15:00:08.990168+00:00",
+  "updatedAt": "2026-12-24T14:57:59.013303+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3013,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-23T15:00:08.990168+00:00",
-    "Moto2": "2026-12-23T15:00:08.990168+00:00",
-    "Moto3": "2026-12-23T15:00:08.990168+00:00",
+    "MotoGP": "2026-12-24T14:57:59.013303+00:00",
+    "Moto2": "2026-12-24T14:57:59.013303+00:00",
+    "Moto3": "2026-12-24T14:57:59.013303+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-23T15:00:08.990168+00:00",
-    "F2": "2026-12-23T15:00:08.990168+00:00",
-    "F3": "2026-12-23T15:00:08.990168+00:00",
-    "WEC": "2026-12-23T15:00:08.990168+00:00"
+    "F1": "2026-12-24T14:57:59.013303+00:00",
+    "F2": "2026-12-24T14:57:59.013303+00:00",
+    "F3": "2026-12-24T14:57:59.013303+00:00",
+    "WEC": "2026-12-24T14:57:59.013303+00:00"
   },
-  "newsUpdatedAt": "2026-12-23T15:00:09.911805+00:00",
-  "newsCheckedAt": "2026-12-23T15:00:09.911805+00:00"
+  "newsUpdatedAt": "2026-12-24T14:57:59.877282+00:00",
+  "newsCheckedAt": "2026-12-24T14:57:59.877282+00:00"
 }
