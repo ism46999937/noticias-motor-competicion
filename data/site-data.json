@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2027-01-01",
+      "title": "Rio, are you ready? Pre-register now for the 2027 MotoGP Season Launch!",
+      "summary": "New bikes, new faces and a whole new era. MotoGP is heading to Rio de Janeiro for four days of FREE celebrations from 18 to 21 February!",
+      "url": "https://www.motogp.com/en/news/2027/01/01/rio-are-you-ready-pre-register-now-for-the-2027-motogp-season-launch/1272408",
+      "series": "MotoGP",
+      "source": "MotoGP.com"
+    },
+    {
       "date": "2026-12-30",
       "title": "MEMORABLE MOMENTS: MotoGP’s unforgettable end to 2026",
       "summary": "We’ve had a season for the history books, offering shock moments on and off the track… Check out some of the best!",
@@ -103,14 +111,6 @@
       "title": "F1 – Verstappen takes dramatic Abu Dhabi victory after late pass on Piastri",
       "summary": "Titular de la fuente oficial. Abre el enlace para leer el comunicado original.",
       "url": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "MotoGP's new technical regulations make stunning debut in Valencia",
-      "summary": "The timesheets get even tighter as the most exciting sport on Earth gears up for a new era",
-      "url": "https://www.motogp.com/en/news/2026/12/04/motogps-new-technical-regulations-make-stunning-debut-in-valencia/1269958",
-      "series": "MotoGP",
-      "source": "MotoGP.com"
     },
     {
       "date": "2026-11-29",
@@ -2994,7 +2994,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-31T15:31:34.678015+00:00",
+  "updatedAt": "2027-01-01T15:55:53.952677+00:00",
   "sources": {
     "F1": "https://www.fia.com/news/2026-fia-sporting-calendars-approved-world-motor-sport-council",
     "F2": "https://www.fia.com/news/miami-and-montreal-host-fia-formula-2-championship-rounds-2026",
@@ -3013,15 +3013,15 @@
     "WEC": "https://api.fia.com/events/world-endurance-championship/season-2026/standings"
   },
   "standingsUpdatedAt": {
-    "MotoGP": "2026-12-31T15:31:34.678015+00:00",
-    "Moto2": "2026-12-31T15:31:34.678015+00:00",
-    "Moto3": "2026-12-31T15:31:34.678015+00:00",
+    "MotoGP": "2027-01-01T15:55:53.952677+00:00",
+    "Moto2": "2027-01-01T15:55:53.952677+00:00",
+    "Moto3": "2027-01-01T15:55:53.952677+00:00",
     "Superbikes": "2026-10-18T00:00:00+00:00",
-    "F1": "2026-12-31T15:31:34.678015+00:00",
-    "F2": "2026-12-31T15:31:34.678015+00:00",
-    "F3": "2026-12-31T15:31:34.678015+00:00",
-    "WEC": "2026-12-31T15:31:34.678015+00:00"
+    "F1": "2027-01-01T15:55:53.952677+00:00",
+    "F2": "2027-01-01T15:55:53.952677+00:00",
+    "F3": "2027-01-01T15:55:53.952677+00:00",
+    "WEC": "2027-01-01T15:55:53.952677+00:00"
   },
-  "newsUpdatedAt": "2026-12-30T15:22:35.032838+00:00",
-  "newsCheckedAt": "2026-12-31T15:31:35.142038+00:00"
+  "newsUpdatedAt": "2027-01-01T15:55:55.349098+00:00",
+  "newsCheckedAt": "2027-01-01T15:55:55.349098+00:00"
 }
